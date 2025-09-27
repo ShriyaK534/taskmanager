@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Your Daily Buddy</h1>
+      <h3>Tasks? Handled!✓</h3>
+      <p id="quote" class="quote">Stay productive! ✨</p>
+    </header>
+
+    <div class="main-content">
+      <!-- Left: Add Task Section -->
+      <section id="add-task">
+        <h2>Drop your mission here!</h2>
+        <form id="taskForm">
+          <input id="title" type="text" placeholder="Task Title" required>
+          <input id="description" type="text" placeholder="Description" required>
+          <input id="deadline" type="date" required>
+          <button type="submit">Add Task</button>
+        </form>
+    
+      </section>
+
+      <!-- Right: Task List -->
+      <section id="task-list-section">
+        <h2>Here are your tasks</h2>
+        <ul id="taskList"></ul>
+      </section>
+    </div>
+  </div>
+
+  <!-- Include JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
